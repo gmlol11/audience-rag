@@ -1,0 +1,64 @@
+.fact-card {
+  background: var(--bg-card-soft);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition:
+    transform 0.12s ease-out,
+    border-color 0.12s ease-out,
+    box-shadow 0.12s ease-out;
+}
+
+.fact-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255, 112, 0, 0.35);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.fact-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.fact-type {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--accent-strong);
+}
+
+.fact-year {
+  font-size: 11px;
+  color: var(--text-soft);
+}
+
+.fact-text {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-main);
+}
+
+.fact-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.fact-tag-pill {
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  font-size: 11px;
+}
+
+.fact-source {
+  margin-top: auto;
+  font-size: 11px;
+  color: var(--text-soft);
+}

@@ -1,0 +1,10 @@
+segment-rag/
+  backend/
+    app/
+      __init__.py
+      main.py
+      database.py
+      models.py
+      llm_client.py
+    requirements.txt
+    Dockerfile
